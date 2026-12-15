@@ -1,3 +1,11 @@
+# Project 4 模型练习历史版本
+
+**[进入 Project 4 / Final Project 统一仓库](https://github.com/xizixuan0103/final-multimodal-retrieval)**
+
+模型代码与提交历史已合并到上方仓库。请在统一仓库查看 [实验报告](https://github.com/xizixuan0103/final-multimodal-retrieval/blob/v2.0.0/report/Final-Report.pdf)、[答辩 PPT](https://github.com/xizixuan0103/final-multimodal-retrieval/blob/v2.0.0/report/Project4-Final.pptx)、网页、图库和复现说明。此处保留 v1.0.0 的模型练习供追溯。
+
+---
+
 # Project 4 · NumPy 多模态图文检索
 
 完成版使用 P1 已通过验证的图像编码器，补齐 P4 的文本编码、余弦相似度和对称 CLIP 损失。使用课程完整图文权重进行本地推理。
