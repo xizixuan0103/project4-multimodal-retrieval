@@ -2,7 +2,7 @@
 
 **[进入 Project 4 / Final Project 统一仓库](https://github.com/xizixuan0103/final-multimodal-retrieval)**
 
-模型代码与提交历史已合并到上方仓库。请在统一仓库查看 [实验报告](https://github.com/xizixuan0103/final-multimodal-retrieval/blob/main/report/Final-Report.pdf)、[答辩 PPT](https://github.com/xizixuan0103/final-multimodal-retrieval/blob/main/report/Project4-Final.pptx)、网页、图库和复现说明。此处保留 v1.0.0 的模型练习供追溯。
+模型代码与提交历史已合并到上方仓库。请在统一仓库查看 [实验报告](https://github.com/xizixuan0103/final-multimodal-retrieval/blob/main/report/Final-Report.pdf)、网页、图库和复现说明。此处保留 v1.0.0 的模型练习供追溯。
 
 ---
 
